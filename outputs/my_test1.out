@@ -1,0 +1,43 @@
+document:
+. map value:
+. . key: [project]
+. . map value:
+. . . key: [name]
+. . . string value: [Flex Parser]
+. . . key: [metadata]
+. . . map value:
+. . . . key: [version]
+. . . . numeric value: [2.0]
+. . . . key: [tags]
+. . . . list value:
+. . . . . string value: [lexer]
+. . . . . string value: [yaml]
+. . . . . string value: [homework]
+. . . key: [milestones]
+. . . list value:
+. . . . map value:
+. . . . . key: [id]
+. . . . . numeric value: [1]
+. . . . . key: [task]
+. . . . . string value: [Logic implementation]
+. . . . . key: [status]
+. . . . . string value: [completed]
+. . . . map value:
+. . . . . key: [id]
+. . . . . numeric value: [2]
+. . . . . key: [task]
+. . . . . string value: [Indentation fix]
+. . . . . key: [status]
+. . . . . string value: [in progress]
+. . . key: [author]
+. . . map value:
+. . . . key: [name]
+. . . . string value: [Rusanescu Andrei-Marian]
+. . . . key: [role]
+. . . . string value: [student]
+. . key: [settings]
+. . map value:
+. . . key: [active]
+. . . string value: [true]
+. . . key: [retries]
+. . . numeric value: [5]

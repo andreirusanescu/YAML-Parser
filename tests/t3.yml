@@ -1,0 +1,12 @@
+--- # the combine
+    statistics:
+        version1: {nPulses: 5, accuracy: '57%'}
+        version2: {nPulses: 7, accuracy: '78%'}
+        version3: incomplete
+---
+    lists-all-the-way-down:
+        - ['do shopping', 'take bus', 'go home', 'go to the party', 42 ]
+        -
+            - milk
+            - cookies
+            - presents-for-Santa: [ 'cool hat', 'weight scale', 'some nice party glasses' ]

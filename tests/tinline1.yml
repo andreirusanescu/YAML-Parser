@@ -1,0 +1,11 @@
+---
+# values
+    a: 5
+    b: 'string value'
+    c: value
+    d: '125'
+---
+# maps
+    mapone: {key1: value, key2: value2}
+    maptwo: {key1: {a: b, other: 22}, key2: value}
+

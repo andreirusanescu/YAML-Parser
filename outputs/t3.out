@@ -1,0 +1,37 @@
+document:
+. map value:
+. . key: [statistics]
+. . map value:
+. . . key: [version1]
+. . . map value:
+. . . . key: [nPulses]
+. . . . numeric value: [5]
+. . . . key: [accuracy]
+. . . . string value: [57%]
+. . . key: [version2]
+. . . map value:
+. . . . key: [nPulses]
+. . . . numeric value: [7]
+. . . . key: [accuracy]
+. . . . string value: [78%]
+. . . key: [version3]
+. . . string value: [incomplete]
+document:
+. map value:
+. . key: [lists-all-the-way-down]
+. . list value:
+. . . list value:
+. . . . string value: [do shopping]
+. . . . string value: [take bus]
+. . . . string value: [go home]
+. . . . string value: [go to the party]
+. . . . numeric value: [42]
+. . . list value:
+. . . . string value: [milk]
+. . . . string value: [cookies]
+. . . . map value:
+. . . . . key: [presents-for-Santa]
+. . . . . list value:
+. . . . . . string value: [cool hat]
+. . . . . . string value: [weight scale]
+. . . . . . string value: [some nice party glasses]

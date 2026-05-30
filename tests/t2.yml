@@ -1,0 +1,28 @@
+---
+    zero-list: a
+    zero-list2: b
+    one-list:
+        - one
+        - two # step
+        - three # step
+    lists-all-the-way-down:
+        - # tasks
+            - 'do shopping'
+            - 'take bus'
+            - 'go home'
+            - 'go to the party'
+            - 42
+        - # shopping list
+            - milk
+            - cookies
+            - presents-for-Santa:
+                - 'cool hat'
+                - 'weight scale'
+                - 'some nice party glasses'
+        - # my contacts
+            - Fred
+            - Jason
+            - Frank
+            - squibbles
+    alldone:
+        - done

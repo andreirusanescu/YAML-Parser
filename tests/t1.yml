@@ -1,0 +1,26 @@
+---
+    experiments_fields:
+        - instrument
+        - pulseEnergy
+        - pulseDuration
+        - repetition
+        - spotSize
+    experiments2:
+        -   instrument:      'Lasik 2000'
+            pulseEnergy:     54
+            pulseDuration:   12
+            repetition:      1000
+            spotSize:        1mm
+        -   instrument:      'Lasik 2000'
+            pulseEnergy:     50
+            pulseDuration:   10
+            repetition:      500
+            spotSize:        2mm
+    statistics:
+        version1:
+            nPulses: 5
+            accuracy: '57%'
+        version2:
+            nPulses: 7
+            accuracy: '78%'
+        version3: incomplete

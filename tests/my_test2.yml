@@ -1,0 +1,14 @@
+--- # Test Document 2
+    data_structures:
+        matrix: [ [1, 0, 0], [0, 1, 0], [0, 0, 1] ]
+        nested_maps:
+            - {id: 101, data: {val: A, active: yes}}
+            - {id: 102, data: {val: B, active: no}}
+        mixed_list:
+            - simple_item
+            - [inline, list, inside]
+            - {inline_map: inside_list}
+        empty_cases:
+            list: []
+            map: {}
+    footer: 'End of tests'

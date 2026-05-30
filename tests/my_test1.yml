@@ -1,0 +1,19 @@
+--- # Test Document 1
+    project:
+        name: 'Flex Parser'
+        metadata:
+            version: 2.0
+            tags: [lexer, yaml, homework]
+        milestones:
+            -   id: 1
+                task: 'Logic implementation'
+                status: completed
+            -   id: 2
+                task: 'Indentation fix'
+                status: 'in progress'
+        author:
+            name: 'Rusanescu Andrei-Marian'
+            role: student
+    settings:
+        active: true
+        retries: 5

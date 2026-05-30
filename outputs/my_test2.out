@@ -1,0 +1,58 @@
+document:
+. map value:
+. . key: [data_structures]
+. . map value:
+. . . key: [matrix]
+. . . list value:
+. . . . list value:
+. . . . . numeric value: [1]
+. . . . . numeric value: [0]
+. . . . . numeric value: [0]
+. . . . list value:
+. . . . . numeric value: [0]
+. . . . . numeric value: [1]
+. . . . . numeric value: [0]
+. . . . list value:
+. . . . . numeric value: [0]
+. . . . . numeric value: [0]
+. . . . . numeric value: [1]
+. . . key: [nested_maps]
+. . . list value:
+. . . . map value:
+. . . . . map value:
+. . . . . . key: [id]
+. . . . . . numeric value: [101]
+. . . . . . key: [data]
+. . . . . . map value:
+. . . . . . . key: [val]
+. . . . . . . string value: [A]
+. . . . . . . key: [active]
+. . . . . . . string value: [yes]
+. . . . . map value:
+. . . . . . key: [id]
+. . . . . . numeric value: [102]
+. . . . . . key: [data]
+. . . . . . map value:
+. . . . . . . key: [val]
+. . . . . . . string value: [B]
+. . . . . . . key: [active]
+. . . . . . . string value: [no]
+. . . key: [mixed_list]
+. . . list value:
+. . . . string value: [simple_item]
+. . . . list value:
+. . . . . string value: [inline]
+. . . . . string value: [list]
+. . . . . string value: [inside]
+. . . . map value:
+. . . . . map value:
+. . . . . . key: [inline_map]
+. . . . . . string value: [inside_list]
+. . . key: [empty_cases]
+. . . map value:
+. . . . key: [list]
+. . . . list value:
+. . . . key: [map]
+. . . . map value:
+. . key: [footer]
+. . string value: [End of tests]

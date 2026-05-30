@@ -1,0 +1,49 @@
+document:
+. map value:
+. . key: [experiments_fields]
+. . list value:
+. . . string value: [instrument]
+. . . string value: [pulseEnergy]
+. . . string value: [pulseDuration]
+. . . string value: [repetition]
+. . . string value: [spotSize]
+. . key: [experiments2]
+. . list value:
+. . . map value:
+. . . . key: [instrument]
+. . . . string value: [Lasik 2000]
+. . . . key: [pulseEnergy]
+. . . . numeric value: [54]
+. . . . key: [pulseDuration]
+. . . . numeric value: [12]
+. . . . key: [repetition]
+. . . . numeric value: [1000]
+. . . . key: [spotSize]
+. . . . string value: [1mm]
+. . . map value:
+. . . . key: [instrument]
+. . . . string value: [Lasik 2000]
+. . . . key: [pulseEnergy]
+. . . . numeric value: [50]
+. . . . key: [pulseDuration]
+. . . . numeric value: [10]
+. . . . key: [repetition]
+. . . . numeric value: [500]
+. . . . key: [spotSize]
+. . . . string value: [2mm]
+. . key: [statistics]
+. . map value:
+. . . key: [version1]
+. . . map value:
+. . . . key: [nPulses]
+. . . . numeric value: [5]
+. . . . key: [accuracy]
+. . . . string value: [57%]
+. . . key: [version2]
+. . . map value:
+. . . . key: [nPulses]
+. . . . numeric value: [7]
+. . . . key: [accuracy]
+. . . . string value: [78%]
+. . . key: [version3]
+. . . string value: [incomplete]
